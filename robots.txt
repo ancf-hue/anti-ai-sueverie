@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ancf-hue.github.io/anti-ai-sueverie/sitemap.xml
